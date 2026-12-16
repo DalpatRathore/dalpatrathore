@@ -136,7 +136,7 @@ flowchart LR
 
 <h2><img width="28" src="./assets/icons/icon-graph.png" /><i> GitHub Contribution Graph:</i></h2>
 
-[![Dalpat Rathore's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=DalpatRathore&theme=rogue&line=f4791f&point=461220)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Dalpat Rathore's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=DalpatRathore&theme=rogue&line=f4791f&point=461220)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 <img align="center" alt="line" src="./assets/images/line-1.svg">
 
