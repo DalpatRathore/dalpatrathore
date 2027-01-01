@@ -109,6 +109,14 @@ flowchart LR
 ![Markdown](https://img.shields.io/badge/Markdown-000000?style=plastic&logo=markdown&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white)
 
+## 🤝 Let's Connect
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=plastic&logo=vercel&logoColor=white)](https://dalpatrathore.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=plastic&logo=github&logoColor=white)](https://github.com/DalpatRathore)
+<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=plastic&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dalpat-rathore/)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=plastic&logo=twitter&logoColor=white)](https://twitter.com/ingenuity_brain) -->
+
+
 <h2> <img width="25" src="./assets/icons/icon-stats.png" /><i> GitHub Stats:</i></h2>
 
 <table border="0">
