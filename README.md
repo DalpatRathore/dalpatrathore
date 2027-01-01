@@ -115,19 +115,19 @@ flowchart LR
   <tr>
     <td valign="top">
       <a href="https://github.com/anuraghazra/github-readme-stats">
-        <img src="https://github-readme-stats.vercel.app/api?username=dalpatrathore&count_private=true&show_icons=true&icon_color=FFA500&title_color=f4791f&bg_color=0,03071e,0F2027,03071e&border_radius=10&cache_seconds=86400" alt="Dalpat Rathore's GitHub stats" />
+        <img src="https://github-readme-stats.vercel.app/api?username=DalpatRathore&count_private=true&show_icons=true&icon_color=FFA500&title_color=f4791f&bg_color=0,03071e,0F2027,03071e&text_color=abcdef&border_radius=10" alt="Dalpat Rathore's GitHub stats" />
       </a>
     </td>
     <td valign="top">
       <a href="https://github.com/anuraghazra/github-readme-stats">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dalpatrathore&layout=compact&langs_count=10&hide_border=true&cache_seconds=86400" alt="Top Languages" />
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DalpatRathore&layout=compact&langs_count=10&hide_border=true" alt="Top Languages" />
       </a>
     </td>
   </tr>
    <tr>
     <td colspan="2" align="center">
       <a href="https://git.io/streak-stats">
-        <img src="https://nirzak-streak-stats.vercel.app?user=dalpatrathore&hide_border=true&background=f6f8fa&stroke=001427&ring=e36414&fire=e36414&currStreakNum=03045e&sideNums=03045e&currStreakLabel=03045e&sideLabels=240046&dates=fb5607&date_format=j%20M%5B%20Y%5D" alt="Dalpat Rathore's GitHub Readme Streak Stats" />
+        <img src="https://github-readme-streak-stats.herokuapp.com?user=dalpatrathore&hide_border=true&background=f6f8fa&stroke=001427&ring=e36414&fire=e36414&currStreakNum=03045e&sideNums=03045e&currStreakLabel=03045e&sideLabels=240046&dates=fb5607&date_format=j%20M%5B%20Y%5D" alt="Dalpat Rathore's GitHub Readme Streak Stats" />
       </a>
     </td>
     
@@ -136,7 +136,7 @@ flowchart LR
 
 <h2><img width="28" src="./assets/icons/icon-graph.png" /><i> GitHub Contribution Graph:</i></h2>
 
-[![Dalpat Rathore's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=dalpatrathore&theme=rogue&line=f4791f&point=461220)](https://github.com/Ashutosh00710/github-readme-activity-graph)
+[![Dalpat Rathore's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=DalpatRathore&theme=rogue&line=f4791f&point=461220)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 <img align="center" alt="line" src="./assets/images/line-1.svg">
 
